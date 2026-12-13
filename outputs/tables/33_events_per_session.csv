@@ -1,0 +1,5 @@
+session_type,sessions,avg_events_per_session,median_events_per_session
+ALL sessions,23016650,4.77,2.0
+browse only,20237680,4.22,2.0
+"cart, no purchase",1376212,9.38,6.0
+purchase session,1402758,8.16,5.0

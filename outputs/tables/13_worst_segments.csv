@@ -1,0 +1,7 @@
+dimension,segment,sessions_viewed,view_to_cart_pct,cart_to_purchase_pct,why_flagged
+hour_utc,01,290269.0,6.54,28.84,lowest cart_to_purchase
+hour_utc,00,149040.0,6.25,32.34,lowest view_to_cart
+price_band,1: <20,2026975.0,4.49,31.13,lowest view_to_cart
+top_category,apparel,1033421.0,2.84,34.47,lowest view_to_cart
+weekday,Sat,3682458.0,12.2,34.67,lowest cart_to_purchase
+weekday,Tue,3150788.0,7.29,47.9,lowest view_to_cart

@@ -1,0 +1,7 @@
+level,step,count,pct_of_viewers,pct_of_previous_step
+session,1 view,22242203,100.0,100.0
+session,2 cart,2053784,9.23,9.23
+session,3 purchase,937335,4.21,45.64
+user,1 view,5316128,100.0,100.0
+user,2 cart,1053761,19.82,19.82
+user,3 purchase,565775,10.64,53.69

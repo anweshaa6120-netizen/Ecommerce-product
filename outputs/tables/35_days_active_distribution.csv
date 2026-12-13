@@ -1,0 +1,6 @@
+days_active_bucket,sort_key,users,pct_of_users
+1 day,1,2700664,50.8
+2 days,2,928994,17.47
+3-5 days,3,1022956,19.24
+6-10 days,6,455559,8.57
+11+ days,11,208476,3.92
